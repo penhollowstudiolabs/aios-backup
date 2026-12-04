@@ -552,7 +552,7 @@
     "view_count": 0
   },
   "google-workspace": {
-    "archived_at": null,
+    "archived_at": "2026-12-04T12:51:56.016393+00:00",
     "created_at": "2026-08-21T02:28:34.942685+00:00",
     "created_by": null,
     "last_patched_at": null,
@@ -562,7 +562,7 @@
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 3,
     "view_count": 3
   },
@@ -625,7 +625,7 @@
     "view_count": 4
   },
   "himalaya": {
-    "archived_at": null,
+    "archived_at": "2026-12-04T12:51:56.040592+00:00",
     "created_at": "2026-08-21T02:28:34.954980+00:00",
     "created_by": null,
     "last_patched_at": null,
@@ -635,7 +635,7 @@
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 3,
     "view_count": 3
   },
@@ -739,7 +739,7 @@
     "view_count": 1
   },
   "local-llm-deployment": {
-    "archived_at": null,
+    "archived_at": "2026-12-04T12:51:56.067754+00:00",
     "created_at": "2026-08-23T21:44:09.334074+00:00",
     "created_by": "agent",
     "last_patched_at": "2026-08-31T02:38:27.786229+00:00",
@@ -749,7 +749,7 @@
     "patch_count": 7,
     "patch_generation": 7,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 36,
     "view_count": 36
   },
