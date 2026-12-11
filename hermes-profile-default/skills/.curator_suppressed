@@ -32,6 +32,7 @@ github-issues
 github-pr-workflow
 github-repo-management
 google-workspace
+grounded-citations
 hermes-agent-skill-authoring
 himalaya
 huggingface-hub
@@ -39,6 +40,7 @@ humanizer
 imessage
 inspecting-hermes-desktop-dom
 llama-cpp
+llm-wiki
 manim-video
 maps
 meeting-action-items
@@ -74,3 +76,4 @@ weekly-review-planning
 weights-and-biases
 xlsx
 xurl
+youtube-content
