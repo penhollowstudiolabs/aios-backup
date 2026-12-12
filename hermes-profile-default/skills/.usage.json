@@ -50,14 +50,14 @@
     "created_by": null,
     "last_patched_at": null,
     "last_reused_patch_generation": 0,
-    "last_used_at": "2026-09-05T02:12:01.535465+00:00",
-    "last_viewed_at": "2026-09-05T02:12:01.507367+00:00",
+    "last_used_at": "2026-12-12T16:59:28.011603+00:00",
+    "last_viewed_at": "2026-12-12T16:59:28.007933+00:00",
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
     "state": "active",
-    "use_count": 9,
-    "view_count": 9
+    "use_count": 10,
+    "view_count": 10
   },
   "agentmail-realtime-alerts": {
     "archived_at": null,
@@ -587,14 +587,14 @@
     "created_by": null,
     "last_patched_at": null,
     "last_reused_patch_generation": 0,
-    "last_used_at": "2026-10-24T04:39:29.612894+00:00",
-    "last_viewed_at": "2026-10-24T04:39:29.609437+00:00",
+    "last_used_at": "2026-12-12T16:55:20.373763+00:00",
+    "last_viewed_at": "2026-12-12T16:55:20.365026+00:00",
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
     "state": "stale",
-    "use_count": 34,
-    "view_count": 34
+    "use_count": 35,
+    "view_count": 35
   },
   "hermes-agent-skill-authoring": {
     "archived_at": "2026-11-20T11:47:05.807451+00:00",
