@@ -25,15 +25,15 @@
       "schedule_display": "every 720m",
       "repeat": {
         "times": null,
-        "completed": 842
+        "completed": 844
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-22T14:47:30.004577-07:00",
-      "next_run_at": "2026-12-12T18:50:00.982901-08:00",
-      "last_run_at": "2026-12-12T06:50:00.982901-08:00",
+      "next_run_at": "2026-12-13T18:50:35.611473-08:00",
+      "last_run_at": "2026-12-13T06:50:35.611473-08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -69,15 +69,15 @@
       "schedule_display": "0 14 * * *",
       "repeat": {
         "times": null,
-        "completed": 111
+        "completed": 112
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-22T14:47:37.706999-07:00",
-      "next_run_at": "2026-12-13T14:00:00-08:00",
-      "last_run_at": "2026-12-11T14:00:47.545684-08:00",
+      "next_run_at": "2026-12-14T14:00:00-08:00",
+      "last_run_at": "2026-12-12T14:00:21.641341-08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -87,8 +87,8 @@
       "enabled_toolsets": null,
       "workdir": null,
       "fire_claim": {
-        "at": "2026-12-12T14:00:18.972206-08:00",
-        "by": "aios:846:014b39c2cabf48f39c67e674705b97bd"
+        "at": "2026-12-13T14:00:45.192909-08:00",
+        "by": "aios:846:3bc100a129c14787805028dccf4837ca"
       }
     },
     {
@@ -116,15 +116,15 @@
       "schedule_display": "0 13 * * 0",
       "repeat": {
         "times": null,
-        "completed": 17
+        "completed": 18
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-22T14:47:44.669150-07:00",
-      "next_run_at": "2026-12-13T13:00:00-08:00",
-      "last_run_at": "2026-12-06T13:00:21.877851-08:00",
+      "next_run_at": "2026-12-20T13:00:00-08:00",
+      "last_run_at": "2026-12-13T13:00:45.054261-08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -136,5 +136,5 @@
       "fire_claim": null
     }
   ],
-  "updated_at": "2026-12-12T14:00:18.972521-08:00"
+  "updated_at": "2026-12-13T14:00:45.193377-08:00"
 }
