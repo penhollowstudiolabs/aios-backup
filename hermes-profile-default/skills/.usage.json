@@ -15,7 +15,7 @@
     "view_count": 10
   },
   "agent-handoff-protocol": {
-    "archived_at": null,
+    "archived_at": "2026-12-18T13:57:05.320673+00:00",
     "created_at": "2026-08-24T05:38:01.907129+00:00",
     "created_by": "agent",
     "last_patched_at": "2026-08-30T22:41:49.718298+00:00",
@@ -25,7 +25,7 @@
     "patch_count": 2,
     "patch_generation": 2,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 11,
     "view_count": 11
   },
@@ -592,7 +592,7 @@
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
-    "state": "stale",
+    "state": "active",
     "use_count": 35,
     "view_count": 35
   },
