@@ -1,1 +1,1 @@
-{"pid": 846, "updated_at": "2026-12-18T22:00:05.897254+00:00", "monotonic": 5358573.308321126, "start_time": 1792272648.2037473, "mem": {"rss_kib": 344164, "mem_total_kib": 16376008, "mem_available_kib": 15074456, "swap_used_kib": 0}}
+{"pid": 846, "updated_at": "2026-12-19T21:59:53.749761+00:00", "monotonic": 5444961.160824933, "start_time": 1792272648.2037473, "mem": {"rss_kib": 344144, "mem_total_kib": 16376008, "mem_available_kib": 15070896, "swap_used_kib": 0}}
