@@ -25,15 +25,15 @@
       "schedule_display": "every 720m",
       "repeat": {
         "times": null,
-        "completed": 874
+        "completed": 876
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-22T14:47:30.004577-07:00",
-      "next_run_at": "2026-12-28T18:58:34.780737-08:00",
-      "last_run_at": "2026-12-28T06:58:34.780737-08:00",
+      "next_run_at": "2026-12-29T18:59:05.138252-08:00",
+      "last_run_at": "2026-12-29T06:59:05.138252-08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -69,15 +69,15 @@
       "schedule_display": "0 14 * * *",
       "repeat": {
         "times": null,
-        "completed": 127
+        "completed": 128
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-22T14:47:37.706999-07:00",
-      "next_run_at": "2026-12-29T14:00:00-08:00",
-      "last_run_at": "2026-12-27T14:00:16.525055-08:00",
+      "next_run_at": "2026-12-30T14:00:00-08:00",
+      "last_run_at": "2026-12-28T14:00:46.821547-08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -87,8 +87,8 @@
       "enabled_toolsets": null,
       "workdir": null,
       "fire_claim": {
-        "at": "2026-12-28T14:00:44.314947-08:00",
-        "by": "aios:846:e0b9edf8fd4e4c4e977784e423a69719"
+        "at": "2026-12-29T14:00:27.728678-08:00",
+        "by": "aios:863:3ce1eba5248c4c4880a5efe64e85ba77"
       }
     },
     {
@@ -136,5 +136,5 @@
       "fire_claim": null
     }
   ],
-  "updated_at": "2026-12-28T14:00:44.315464-08:00"
+  "updated_at": "2026-12-29T14:00:27.729135-08:00"
 }
